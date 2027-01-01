@@ -38,6 +38,7 @@ jobs:
           FIREBASE_API_KEY: ${{ secrets.FIREBASE_API_KEY }}
           FIREBASE_APP_ID: ${{ secrets.FIREBASE_APP_ID }}
         run: |
+          mkdir -p src/environments
           node -e "
             const fs = require('fs');
             const content = \`export const environment = {

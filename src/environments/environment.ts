@@ -15,16 +15,16 @@ const firebaseConfig = {
 };
 
 export const environment = {
-    production: false,
+  production: false,
   firebase: {
-  apiKey: "",
-  authDomain: "tienda-friki-app.firebaseapp.com",
-  projectId: "tienda-friki-app",
-  storageBucket: "tienda-friki-app.firebasestorage.app",
-  messagingSenderId: "687097500570",
-  appId: ""
-}
-}
+    apiKey: '',
+    authDomain: 'tienda-friki-app.firebaseapp.com',
+    projectId: 'tienda-friki-app',
+    storageBucket: 'tienda-friki-app.firebasestorage.app',
+    messagingSenderId: '687097500570',
+    appId: ''
+  }
+};
 
 // Initialize Firebase
 const app = initializeApp(firebaseConfig);
