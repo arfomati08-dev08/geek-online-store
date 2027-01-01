@@ -17,12 +17,12 @@ const firebaseConfig = {
 export const environment = {
     production: false,
   firebase: {
-  apiKey: "AIzaSyBaatcX9jgHDJsef0DE24-TpDmPtp8Uugw",
+  apiKey: "",
   authDomain: "tienda-friki-app.firebaseapp.com",
   projectId: "tienda-friki-app",
   storageBucket: "tienda-friki-app.firebasestorage.app",
   messagingSenderId: "687097500570",
-  appId: "1:687097500570:web:8a0d5dccc54c6d447c2023"
+  appId: ""
 }
 }
 
